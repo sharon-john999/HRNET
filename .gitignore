@@ -1,0 +1,30 @@
+# Datasets
+train_dataset/
+
+# Model Weights
+hrnet_gcp_epoch_1.pth
+hrnet_gcp_epoch_2.pth
+hrnet_gcp_epoch_3.pth
+hrnet_gcp_epoch_4.pth
+# Keep the main model (epoch 5) by not ignoring it specifically or using allow patterns
+# but the user asked to ignore 1-4. 
+
+# Logs and Temp Files
+*.txt
+nvidia_output.txt
+
+# Scratch and Verification Scripts
+verify_loading.py
+check_*.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+build/
+dist/
+*.egg-info/

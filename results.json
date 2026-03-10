@@ -1,0 +1,362 @@
+{
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP16\\DJI_20250503115400_0188_D.JPG": {
+        "actual": {
+            "center": [
+                1986.56153118144,
+                730.5330192003601
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                1776.0,
+                1387.904761904762
+            ],
+            "shape": "Square",
+            "confidence": 0.21384887397289276
+        },
+        "error_pixels": 690.2707921676064
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP21\\15_3_DJI_0403.JPG": {
+        "actual": {
+            "center": [
+                1749.2170632969323,
+                1894.3360205037757
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                704.0,
+                1283.75
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.29414236545562744
+        },
+        "error_pixels": 1210.493286987458
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP10\\DJI_20250502155052_0338_D.JPG": {
+        "actual": {
+            "center": [
+                1394.5567106863896,
+                178.94663224946734
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                2960.0,
+                3013.214285714286
+            ],
+            "shape": "Square",
+            "confidence": 0.17765428125858307
+        },
+        "error_pixels": 3237.8520385487022
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP16\\11_2_DJI_0270.JPG": {
+        "actual": {
+            "center": [
+                1273.5563391851244,
+                1928.8410575249345
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                4048.0,
+                2665.0
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.13278627395629883
+        },
+        "error_pixels": 2870.447284940424
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP03\\3_DJI_0451.JPG": {
+        "actual": {
+            "center": [
+                2206.69610054066,
+                153.75713649077926
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                3936.0,
+                2632.5
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.2805630564689636
+        },
+        "error_pixels": 3022.359700645039
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP7\\DJI_20250502153922_0089_D.JPG": {
+        "actual": {
+            "center": [
+                1981.4999349736784,
+                317.43181887867775
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                4064.0,
+                2757.5476190476193
+            ],
+            "shape": "Square",
+            "confidence": 0.2554246783256531
+        },
+        "error_pixels": 3207.954432199552
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP2\\DJI_20250502130321_0082_D.JPG": {
+        "actual": {
+            "center": [
+                3006.5708911472348,
+                668.3766948212486
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                4080.0,
+                1698.357142857143
+            ],
+            "shape": "Square",
+            "confidence": 0.2204904705286026
+        },
+        "error_pixels": 1487.6524375904014
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP06\\6_1_DJI_0186.JPG": {
+        "actual": {
+            "center": [
+                2363.766471704069,
+                498.74367507765567
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                928.0,
+                2648.75
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.26797807216644287
+        },
+        "error_pixels": 2585.334128981327
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP20\\15_3_DJI_0220.JPG": {
+        "actual": {
+            "center": [
+                1086.3580400079982,
+                429.5143234432968
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                3504.0,
+                0.0
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.12269771844148636
+        },
+        "error_pixels": 2455.4989718501047
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP13\\12_2_DJI_0701.JPG": {
+        "actual": {
+            "center": [
+                1975.6554785057147,
+                88.61138166493492
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                576.0,
+                292.5
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.23327182233333588
+        },
+        "error_pixels": 1414.4278091149238
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP16\\DJI_20250503115403_0189_D.JPG": {
+        "actual": {
+            "center": [
+                1528.6271589789417,
+                1830.540085801978
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                1024.0,
+                2154.904761904762
+            ],
+            "shape": "Square",
+            "confidence": 0.25032275915145874
+        },
+        "error_pixels": 599.8841660540992
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP4\\DJI_20250502124228_0228_D.JPG": {
+        "actual": {
+            "center": [
+                3694.79094673049,
+                293.98642705894815
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                2672.0,
+                3031.4761904761904
+            ],
+            "shape": "Square",
+            "confidence": 0.3271588683128357
+        },
+        "error_pixels": 2922.319545417311
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP11\\DJI_20250502160858_0066_D.JPG": {
+        "actual": {
+            "center": [
+                2597.0960519421733,
+                2595.972574666053
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                3760.0,
+                2994.9523809523807
+            ],
+            "shape": "Square",
+            "confidence": 0.2280968576669693
+        },
+        "error_pixels": 1229.4431577884177
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP01\\1_DJI_0043.JPG": {
+        "actual": {
+            "center": [
+                1193.4257859517543,
+                2107.4107174188084
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                3808.0,
+                1527.5
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.373662531375885
+        },
+        "error_pixels": 2678.114030608704
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP18\\14_3_DJI_0068.JPG": {
+        "actual": {
+            "center": [
+                3188.942377946709,
+                1983.096571253608
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                1904.0,
+                1023.75
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.2144685536623001
+        },
+        "error_pixels": 1603.5656389494623
+    },
+    "train_dataset\\Adani GP-III CG\\April_2025\\GCP5\\DJI_20250502123803_0129_D.JPG": {
+        "actual": {
+            "center": [
+                1949.2737820130674,
+                644.793246630245
+            ],
+            "shape": "Square"
+        },
+        "predicted": {
+            "center": [
+                2976.0,
+                511.3333333333333
+            ],
+            "shape": "Square",
+            "confidence": 0.3763512969017029
+        },
+        "error_pixels": 1035.3638370925312
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP08\\7_1_DJI_0419.JPG": {
+        "actual": {
+            "center": [
+                1729.3487261192267,
+                1403.1193312645498
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                3072.0,
+                1738.75
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.37813127040863037
+        },
+        "error_pixels": 1383.9654580405786
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP08\\7_1_DJI_0446.JPG": {
+        "actual": {
+            "center": [
+                921.2282046347455,
+                546.550718512742
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                2112.0,
+                763.75
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.39755064249038696
+        },
+        "error_pixels": 1210.418521221471
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP08\\7_1_DJI_0448.JPG": {
+        "actual": {
+            "center": [
+                497.7481222775002,
+                2223.7741629315233
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                1664.0,
+                2535.0
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.35988742113113403
+        },
+        "error_pixels": 1207.0646063696138
+    },
+    "train_dataset\\Vedanta GOA Bicholim\\MCDR 2024\\GCP15\\10_2_DJI_0109.JPG": {
+        "actual": {
+            "center": [
+                398.68230114709013,
+                272.6825076428581
+            ],
+            "shape": "L-Shape"
+        },
+        "predicted": {
+            "center": [
+                4080.0,
+                2437.5
+            ],
+            "shape": "L-Shape",
+            "confidence": 0.169416144490242
+        },
+        "error_pixels": 4270.659758761302
+    }
+}
